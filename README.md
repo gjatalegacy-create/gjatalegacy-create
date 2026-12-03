@@ -52,7 +52,7 @@ Open to independent reproduction, Rust review, formal-methods collaboration, and
 - **Author / architect:** Bledar Gjata
 - **Project:** ESS-MAI
 - **Research initiative / affiliation:** Gjata Legacy · GJATA — Governance Journey Advancing Traceable Al-bania
-- **Public contact:** [gjata@legacy.al](mailto:gjata@legacy.al)
+- **Public contact:** [gjatalegacy@gmail.com](mailto:gjatalegacy@gmail.com)
 - **ORCID:** [0009-0003-7854-266X](https://orcid.org/0009-0003-7854-266X)
 
 ## Links
