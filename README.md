@@ -1,5 +1,9 @@
 # Bledar Gjata | ESS-MAI | Gjata Legacy
 
+**Official website:** [ESS-MAI — Evidence Before Action · Bledar Gjata](https://ess-mai.gjatalegacy.chatgpt.site/)
+
+[Research catalog](https://ess-mai.gjatalegacy.chatgpt.site/research/) · [Architecture](https://ess-mai.gjatalegacy.chatgpt.site/architecture/) · [Technical review and reproduction](https://ess-mai.gjatalegacy.chatgpt.site/review/)
+
 [![ESS-MAI architecture: GCL authority root above bounded Light, Quantum, and Shadow roles](https://raw.githubusercontent.com/gjatalegacy-create/ESS-MAI/0e9580e6640f8b20e36e52775600bf1b2b465fb7/assets/ess-mai-social-preview.png)](https://github.com/gjatalegacy-create/ESS-MAI)
 
 [![POC build and tests](https://github.com/gjatalegacy-create/ESS-MAI/actions/workflows/poc-validation.yml/badge.svg?branch=main&label=POC%20build%20%26%20tests)](https://github.com/gjatalegacy-create/ESS-MAI/actions/workflows/poc-validation.yml)
