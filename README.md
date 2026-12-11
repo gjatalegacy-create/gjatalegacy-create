@@ -87,3 +87,7 @@ The [ESS-MAI / POC003-007 identity and research network](https://github.com/gjat
 [ESS-MAI UI / Nura Legacy source](https://github.com/gjatalegacy-create/ESS-MAI-UI) · [Full UI distribution and eligible data](https://huggingface.co/datasets/gjata-legacy/ess-mai-ui-nura-legacy). This is a separate interface workspace, not the private AIGovern-Cyber runtime. Publication scope and validation limits are recorded with the UI.
 
 [Public identity, publications and review routes](https://github.com/gjatalegacy-create/AIGovern-Cyber-POC007/blob/main/PUBLIC_NETWORK.md) · [ORCID](https://orcid.org/0009-0003-7854-266X) · [Hugging Face](https://huggingface.co/gjata-legacy) · [HackerNoon author profile](https://hackernoon.com/u/gjatalegacy).
+
+## PoC001 Authority AI Entity
+
+The [E6 review release](https://github.com/gjatalegacy-create/PoC001-Authority-AI-Entity/releases/tag/v1.0.0) asks which reasons for a refusal can be witnessed after restart. On 36 internally reserved cases, the Authority AI owner, memory agent and policy evaluator each produced the expected reason and durable effects. Each obtained the same restart witness when it forwarded the request to the owner. [Software and reviewer instructions](https://github.com/gjatalegacy-create/PoC001-Authority-AI-Entity) · [Hugging Face artifacts](https://huggingface.co/datasets/gjata-legacy/poc001-authority-ai-entity). Independent reproduction is invited.
